@@ -16,7 +16,7 @@ COPY . .
 RUN npm run build
 
 # Production stage
-FROM nginx:1.31.9-alpine
+FROM nginx:1.31.10-alpine
 
 # Copy built files from build stage
 COPY --from=build /app/build /usr/share/nginx/html
